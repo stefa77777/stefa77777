@@ -55,7 +55,7 @@
 <div align="center">
 
 ![Seguidores](https://img.shields.io/github/followers/stefa77777?style=for-the-badge&logo=github&color=7928CA&labelColor=181717)
-![Repositorios](https://img.shields.io/badge/Repositorios-13-A78BFA?style=for-the-badge&logo=git&logoColor=white&labelColor=181717)
+![Repositorios](https://img.shields.io/badge/Repositorios-16-A78BFA?style=for-the-badge&logo=git&logoColor=white&labelColor=181717)
 ![Hackathons](https://img.shields.io/badge/Hackathons-2-F472B6?style=for-the-badge&logo=devpost&logoColor=white&labelColor=181717)
 ![Pull Shark](https://img.shields.io/badge/Logro-Pull_Shark-0A66C2?style=for-the-badge&labelColor=181717)
 
