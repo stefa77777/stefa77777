@@ -16,20 +16,21 @@
 
 ## 🦖 Sobre mí
 
-- 🎓 **Ingeniería de Sistemas**.
+- 🎓 Estudiante de **Ingeniería de Sistemas**.
 - 💻 Desarrolladora **Full Stack** formada en **Generation Colombia** (Full-Stack Java, Cohorte 14).
-- 🤖 Desarrollo soluciones con **Inteligencia Artificial**, creando **agentes bot** para automatizar y facilitar tareas cotidianas.
-- 🛡️ Orientada hacia el área de **SOC**, integrando el desarrollo de software con buenas prácticas de seguridad de la información y monitoreo de defensas.
-- ☕ Trabajo con **Java y Spring Boot** en el backend y **HTML, CSS y JavaScript** en el frontend.
-- 🗄️ Explorando bases de datos **SQL**.
-- 🏆 He participado en **2 hackathons** (ver abajo), donde aprendí a trabajar en equipo y bajo presión.
-- 🔧 Uso **Git y GitHub** para colaborar en proyectos en equipo.
+- 🤖 Desarrollo soluciones con **Inteligencia Artificial**, integrando agentes inteligentes, automatización y herramientas basadas en IA.
+- ☁️ Experiencia en **despliegue de aplicaciones y servicios en la nube**, explorando tecnologías como **AWS y Azure**.
+- ☕ Desarrollo backend con **Java y Spring Boot**, y frontend con **JavaScript, HTML y CSS**.
+- 🗄️ Gestión e integración de bases de datos **SQL** y consumo de APIs REST.
+- 🛡️ Interés en **ciberseguridad y SOC**, con enfoque en seguridad de aplicaciones y monitoreo.
+- 🏆 Participación en **2 hackathons**, fortaleciendo el trabajo colaborativo y la resolución de problemas.
+- 🔧 Manejo de **Git y GitHub** para control de versiones y colaboración en proyectos.
 
 ## 🛠️ Tecnologías y Herramientas
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,python,html,css,mysql,git,github,figma,vscode" alt="Tecnologías" />
+<img src="https://skillicons.dev/icons?i=java,spring,js,python,html,css,mysql,git,github,figma,vscode,aws,azure,docker,cloudflare" alt="Tecnologías y herramientas" />
 
 </div>
 
