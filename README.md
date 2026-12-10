@@ -16,7 +16,7 @@
 
 ## 🦖 Sobre mí
 
-- 🎓 Estudiante de **Ingeniería de Sistemas**.
+- 🎓 **Ingeniería de Sistemas**.
 - 💻 Desarrolladora **Full Stack** formada en **Generation Colombia** (Full-Stack Java, Cohorte 14).
 - 🤖 Desarrollo soluciones con **Inteligencia Artificial**, integrando agentes inteligentes, automatización y herramientas basadas en IA.
 - ☁️ Experiencia en **despliegue de aplicaciones y servicios en la nube**, explorando tecnologías como **AWS y Azure**.
