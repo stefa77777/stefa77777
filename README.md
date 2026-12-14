@@ -26,7 +26,7 @@
 - 🏆 Participación en **2 hackathons**, fortaleciendo el trabajo colaborativo y la resolución de problemas.
 - 🔧 Manejo de **Git y GitHub** para control de versiones y colaboración en proyectos.
 
-## 🛠️ Tecnologías y Herramientas
+## 🛠️ Tecnologías 
 
 <div align="center">
 
