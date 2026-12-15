@@ -20,7 +20,7 @@
 - 💻 Desarrolladora **Full Stack** formada en **Generation Colombia** (Full-Stack Java, Cohorte 14).
 - 🤖 Desarrollo soluciones con **Inteligencia Artificial**, integrando agentes inteligentes, automatización y herramientas basadas en IA.
 - ☁️ Experiencia en **despliegue de aplicaciones y servicios en la nube**, explorando tecnologías como **AWS y Azure**.
-- ☕ Desarrollo backend con **Java y Spring Boot**, y frontend con **JavaScript, HTML y CSS**.
+- ☕ Desarrollo backend con **Java, Spring Boot, node,js , express**, y frontend con **JavaScript, HTML y CSS**.
 - 🗄️ Gestión e integración de bases de datos **SQL** y consumo de APIs REST.
 - 🛡️ Interés en **ciberseguridad y SOC**, con enfoque en seguridad de aplicaciones y monitoreo.
 - 🏆 Participación en **2 hackathons**, fortaleciendo el trabajo colaborativo y la resolución de problemas.
